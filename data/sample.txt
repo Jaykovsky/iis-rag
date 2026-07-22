@@ -1,0 +1,22 @@
+Acme Software Refund Policy
+
+Customers may request a full refund within 14 days of purchase if they are
+unsatisfied with the product, provided the license key has not been
+activated on more than one device.
+
+After 14 days, refunds are handled on a case-by-case basis and are only
+granted if the product is found to have a critical defect that prevents
+normal use, and that defect cannot be resolved by our support team within
+5 business days of being reported.
+
+Subscription plans (monthly or annual) can be cancelled at any time from
+the account dashboard. Cancelling stops future billing but does not
+retroactively refund the current billing period, except where required by
+local consumer protection law.
+
+Enterprise contracts follow the refund terms specified in the signed
+Master Services Agreement (MSA) rather than this general policy.
+
+To request a refund, customers should email support@acmesoftware.example
+with their order number and reason for the request. Support aims to
+respond to all refund requests within 2 business days.
